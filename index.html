@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Duy Vũ - Sinh viên năm 2 ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng.">
+  <title>Nguyễn Duy Vũ | Portfolio Cá Nhân</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <!-- 2.1. Đầu trang và thanh điều hướng -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Nguyễn Duy Vũ</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Mở hoặc đóng menu điều hướng"
+      >
+        Menu
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Điều hướng chính">
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+        <a href="cv.pdf" download class="nav-cv">Tải CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2.2. Giới thiệu đầu trang -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="role">Sinh viên Công nghệ thông tin — Định hướng phát triển phần mềm &amp; Web</p>
+          <h1>Nguyễn Duy Vũ</h1>
+          <p class="hero-desc">
+            Sinh viên năm 2 ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng. Mình kiên trì theo đuổi mục tiêu đến cùng, chủ động tự học và phối hợp tốt trong nhóm.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Xem dự án</a>
+            <a href="#contact" class="btn btn-outline">Liên hệ</a>
+            <a href="cv.pdf" download class="btn btn-ghost">Tải CV</a>
+            <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">
+              Giao diện: Sáng
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' rx='24' fill='%231e3a5f'/%3E%3Ccircle cx='200' cy='155' r='68' fill='%2393c5fd'/%3E%3Cpath d='M85 340c18-62 66-96 115-96s97 34 115 96' fill='%2360a5fa'/%3E%3C/svg%3E"
+            alt="Ảnh đại diện minh họa của Nguyễn Duy Vũ"
+            width="400"
+            height="400"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.3. Giới thiệu bản thân -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Giới thiệu <span>bản thân.</span></h2>
+
+        <p class="about-text">
+          Mình là Nguyễn Duy Vũ, sinh viên năm 2 ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng (nhập học năm 2025). Mình quan tâm đến lập trình nền tảng, cơ sở dữ liệu và xây dựng giao diện web rõ ràng, dễ tương tác. Trong quá trình học, mình đã làm quen và nắm ở mức trung khá với Java, C/C++ và cơ sở dữ liệu, đồng thời hoàn thành chứng chỉ Giáo dục quốc phòng và an ninh theo chương trình đào tạo. Hai điểm mạnh nổi bật của mình là sự kiên trì làm đến cùng khi đã quyết tâm và khả năng tự học kết hợp làm việc nhóm. Mình cũng thích chơi game như một sở thích giúp rèn phản xạ và tư duy chiến thuật. Mục tiêu ngắn hạn của mình là củng cố kiến thức cốt lõi, hoàn thiện thêm các dự án cá nhân và tìm cơ hội thực tập phù hợp.
+        </p>
+
+        <div class="about-meta">
+          <div class="card">
+            <h3>Học vấn &amp; Chứng chỉ</h3>
+            <p>
+              <strong>Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng</strong> — Ngành Công nghệ thông tin (2025 – hiện tại, Sinh viên năm 2).
+              Đã hoàn thành chứng chỉ GDQP theo chương trình đào tạo.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Điểm mạnh &amp; Mục tiêu ngắn hạn</h3>
+            <p>
+              <strong>Điểm mạnh:</strong> Kiên trì làm đến cùng, tự học, làm việc nhóm.
+              <strong>Mục tiêu:</strong> Củng cố Java, C/C++, CSDL và sẵn sàng thực tập.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-actions">
+          <a href="cv.pdf" download class="btn btn-primary">Tải CV (PDF)</a>
+          <a href="cv.pdf" target="_blank" rel="noopener" class="btn btn-outline">Mở CV trong tab mới</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.4. Kỹ năng -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Kỹ năng</h2>
+        <p class="note">Lưu ý: Mọi mức phần trăm dưới đây đều là <strong>mức tự đánh giá</strong> trong quá trình học tập.</p>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Kỹ năng chuyên môn</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-head"><span>Java (OOP)</span><span>72% — Trung khá (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 72%;"></span></div>
+                <small>Lập trình hướng đối tượng, mảng, ArrayList và kế thừa.</small>
+              </li>
+              <li>
+                <div class="skill-head"><span>C / C++</span><span>72% — Trung khá (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 72%;"></span></div>
+                <small>Tư duy thuật toán, hàm, vòng lặp và cấu trúc dữ liệu cơ bản.</small>
+              </li>
+              <li>
+                <div class="skill-head"><span>Cơ sở dữ liệu (SQL Server)</span><span>70% — Trung khá (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 70%;"></span></div>
+                <small>Thiết kế bảng, ràng buộc, View, Stored Procedure và Trigger.</small>
+              </li>
+              <li>
+                <div class="skill-head"><span>HTML5, CSS3 &amp; JavaScript thuần</span><span>68% (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 68%;"></span></div>
+                <small>Dựng bố cục Flexbox/Grid, responsive và xử lý DOM, RegExp.</small>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Kỹ năng bổ trợ</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-head"><span>Kiên trì &amp; Tự học</span><span>85% (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 85%;"></span></div>
+                <small>Đã quyết tâm làm việc gì sẽ theo đến cùng, chủ động tìm tài liệu và sửa lỗi.</small>
+              </li>
+              <li>
+                <div class="skill-head"><span>Làm việc nhóm</span><span>80% (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 80%;"></span></div>
+                <small>Phối hợp trao đổi bài tập, chia đầu việc và hỗ trợ thành viên.</small>
+              </li>
+              <li>
+                <div class="skill-head"><span>Quản lý thời gian &amp; Thuyết trình</span><span>75% (Tự đánh giá)</span></div>
+                <div class="meter"><span style="width: 75%;"></span></div>
+                <small>Sắp xếp lịch học/làm đồ án đúng hạn, trình bày rõ nội dung bài tập.</small>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.5. Dự án cá nhân -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Dự án</h2>
+          <div class="filter-bar" role="group" aria-label="Lọc dự án theo nhóm">
+            <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
+            <button type="button" class="filter-btn" data-filter="Website">Website</button>
+            <button type="button" class="filter-btn" data-filter="Application">Application</button>
+            <button type="button" class="filter-btn" data-filter="Thiết kế giao diện">Thiết kế giao diện</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2.6. Học vấn, kinh nghiệm và hoạt động -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <h2>Học vấn, kinh nghiệm và hoạt động</h2>
+        <ol class="timeline">
+          <li class="card">
+            <span class="time">2025 – Hiện tại</span>
+            <h3>Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng</h3>
+            <p>Sinh viên ngành Công nghệ thông tin (hiện là sinh viên năm 2). Hoàn thành các học phần nền tảng về C/C++, Java OOP, Cơ sở dữ liệu và Thiết kế web.</p>
+          </li>
+          <li class="card">
+            <span class="time">2025 – 2026</span>
+            <h3>Chứng chỉ Giáo dục quốc phòng và an ninh (GDQP)</h3>
+            <p>Hoàn thành chương trình và đạt bằng GDQP bắt buộc theo quy định đào tạo đại học.</p>
+          </li>
+          <li class="card">
+            <span class="time">2026</span>
+            <h3>Thực hành đồ án học phần &amp; Website Portfolio cá nhân</h3>
+            <p>Tự xây dựng bài tập quản lý thư viện bằng Java, truy vấn SQL Server và hoàn thiện website portfolio cá nhân bằng HTML5, CSS3, JavaScript thuần.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2.7. Liên hệ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Liên hệ</h2>
+        <div class="contact-grid">
+          <div class="card contact-info">
+            <h3>Thông tin kết nối</h3>
+            <p>Email: <a href="mailto:nguyenduyvu.it@example.com">nguyenduyvu.it@example.com</a></p>
+            <p>Trường: Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng</p>
+            <ul class="profile-links">
+              <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="card contact-form" novalidate>
+            <div class="field">
+              <label for="name">Họ tên</label>
+              <input id="name" name="name" type="text" required placeholder="Nhập họ và tên">
+              <small class="error-msg" id="name-error"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="ban@example.com">
+              <small class="error-msg" id="email-error"></small>
+            </div>
+
+            <div class="field">
+              <label for="subject">Chủ đề</label>
+              <input id="subject" name="subject" type="text" required placeholder="Ít nhất 5 ký tự">
+              <small class="error-msg" id="subject-error"></small>
+            </div>
+
+            <div class="field">
+              <label for="message">Nội dung</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Nhập nội dung ít nhất 20 ký tự..."></textarea>
+              <small class="error-msg" id="message-error"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Gửi</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hộp thoại chi tiết dự án -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Đóng chi tiết dự án">Đóng</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 2.8. Chân trang -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Nguyễn Duy Vũ — <span id="current-year"></span></p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="attribution">Nguồn: HTML5/CSS3/JS thuần &amp; ảnh SVG tự tạo.</span>
+      </div>
+      <button type="button" class="btn btn-outline" id="back-to-top">Về đầu trang</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
